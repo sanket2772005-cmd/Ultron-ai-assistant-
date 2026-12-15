@@ -1,0 +1,1 @@
+export default { content:['./index.html','./src/**/*.{js,ts,jsx,tsx}'], theme:{extend:{colors:{ultron:{bg:'#050308',panel:'#10051F',violet:'#A855F7',electric:'#7C3AED'}},fontFamily:{sans:['Inter','ui-sans-serif','system-ui']}}}, plugins:[] };
